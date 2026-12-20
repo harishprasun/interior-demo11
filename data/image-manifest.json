@@ -1,0 +1,4042 @@
+{
+ "note": "All photos are free-licensed stock images (Unsplash License / Pexels License), downloaded and cropped into 3 sizes: d=1600x1000 (laptop/desktop, 16:10), t=1024x768 (tablet, 4:3), m=720x900 (mobile, 4:5). '*/' means both office-interior and commercial-interior. No exact photo existed for wallpaper design and wardrobes in some cases; the closest relevant images are used and marked.",
+ "images": [
+  {
+   "key": "kitchen-white-island",
+   "alt": "White modular kitchen with island counter and bar stools",
+   "categories": [
+    "kitchen"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1484154218962-a197022b5858",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/kitchen-white-island-d.webp",
+    "t": "assets/images/kitchen-white-island-t.webp",
+    "m": "assets/images/kitchen-white-island-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1328
+   ],
+   "used_for": [
+    "home-interior/modular-kitchen-design",
+    "portfolio/modular-kitchen"
+   ]
+  },
+  {
+   "key": "kitchen-marble-island",
+   "alt": "Bright kitchen with marble-finish island and pendant lights",
+   "categories": [
+    "kitchen",
+    "lights"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/kitchen-marble-island-d.webp",
+    "t": "assets/images/kitchen-marble-island-t.webp",
+    "m": "assets/images/kitchen-marble-island-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1325
+   ],
+   "used_for": [
+    "*/lights-works",
+    "home-interior/modular-kitchen-design",
+    "portfolio/modular-kitchen"
+   ]
+  },
+  {
+   "key": "kitchen-grey-counter",
+   "alt": "Handle-less grey and white kitchen with fresh produce on the counter",
+   "categories": [
+    "kitchen"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1556911220-bff31c812dba",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/kitchen-grey-counter-d.webp",
+    "t": "assets/images/kitchen-grey-counter-t.webp",
+    "m": "assets/images/kitchen-grey-counter-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1199
+   ],
+   "used_for": [
+    "home-interior/modular-kitchen-design",
+    "portfolio/modular-kitchen"
+   ]
+  },
+  {
+   "key": "kitchen-pendant-sink",
+   "alt": "Kitchen sink area with glass pendant lights and breakfast counter",
+   "categories": [
+    "kitchen",
+    "lights"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1565538810643-b5bdb714032a",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/kitchen-pendant-sink-d.webp",
+    "t": "assets/images/kitchen-pendant-sink-t.webp",
+    "m": "assets/images/kitchen-pendant-sink-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    3000
+   ],
+   "used_for": [
+    "*/lights-works",
+    "home-interior/modular-kitchen-design",
+    "portfolio/modular-kitchen"
+   ]
+  },
+  {
+   "key": "kitchen-blue-wood",
+   "alt": "Contemporary kitchen with blue tall units and warm under-cabinet lighting",
+   "categories": [
+    "kitchen",
+    "crockery"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1588854337236-6889d631faa8",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/kitchen-blue-wood-d.webp",
+    "t": "assets/images/kitchen-blue-wood-t.webp",
+    "m": "assets/images/kitchen-blue-wood-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "home-interior/crockery-unit",
+    "home-interior/modular-kitchen-design",
+    "portfolio/modular-kitchen"
+   ]
+  },
+  {
+   "key": "kitchen-compact-l",
+   "alt": "Compact L-shaped kitchen with dark lower cabinets",
+   "categories": [
+    "kitchen"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1600489000022-c2086d79f9d4",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/kitchen-compact-l-d.webp",
+    "t": "assets/images/kitchen-compact-l-t.webp",
+    "m": "assets/images/kitchen-compact-l-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    2667
+   ],
+   "used_for": [
+    "home-interior/modular-kitchen-design",
+    "portfolio/modular-kitchen"
+   ]
+  },
+  {
+   "key": "kitchen-oak-island",
+   "alt": "Open kitchen with oak cabinetry, white island and black pendants",
+   "categories": [
+    "kitchen",
+    "crockery"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1600585152220-90363fe7e115",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/kitchen-oak-island-d.webp",
+    "t": "assets/images/kitchen-oak-island-t.webp",
+    "m": "assets/images/kitchen-oak-island-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "home-interior/crockery-unit",
+    "home-interior/modular-kitchen-design",
+    "portfolio/modular-kitchen"
+   ]
+  },
+  {
+   "key": "living-blue-sofa",
+   "alt": "Sunlit living room with blue sofa and low white TV console",
+   "categories": [
+    "living",
+    "tv"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1493809842364-78817add7ffb",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/living-blue-sofa-d.webp",
+    "t": "assets/images/living-blue-sofa-t.webp",
+    "m": "assets/images/living-blue-sofa-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1335
+   ],
+   "used_for": [
+    "home-interior/living-room-interior",
+    "home-interior/tv-unit",
+    "portfolio/living-spaces"
+   ]
+  },
+  {
+   "key": "living-plants-reading",
+   "alt": "Cosy living corner with plants, shelves and lounge chair",
+   "categories": [
+    "living",
+    "style"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/living-plants-reading-d.webp",
+    "t": "assets/images/living-plants-reading-t.webp",
+    "m": "assets/images/living-plants-reading-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1488
+   ],
+   "used_for": [
+    "home-interior/interior-style",
+    "home-interior/living-room-interior",
+    "portfolio/living-spaces"
+   ]
+  },
+  {
+   "key": "living-art-windows",
+   "alt": "Living room sofa with cushions below large windows and wall art",
+   "categories": [
+    "living",
+    "painting"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1505691938895-1758d7feb511",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/living-art-windows-d.webp",
+    "t": "assets/images/living-art-windows-t.webp",
+    "m": "assets/images/living-art-windows-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "home-interior/home-painting-services",
+    "home-interior/living-room-interior",
+    "portfolio/living-spaces"
+   ]
+  },
+  {
+   "key": "living-macrame",
+   "alt": "Boho living room with macrame wall hanging and tan leather sofa",
+   "categories": [
+    "living",
+    "style",
+    "wall"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/living-macrame-d.webp",
+    "t": "assets/images/living-macrame-t.webp",
+    "m": "assets/images/living-macrame-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "*/wall-designs",
+    "home-interior/interior-style",
+    "home-interior/living-room-interior",
+    "home-interior/wallpaper-design (closest match: feature walls)",
+    "portfolio/living-spaces"
+   ]
+  },
+  {
+   "key": "living-open-plan",
+   "alt": "Open-plan living and dining area with soft neutral furniture",
+   "categories": [
+    "living",
+    "indoor",
+    "dining"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/living-open-plan-d.webp",
+    "t": "assets/images/living-open-plan-t.webp",
+    "m": "assets/images/living-open-plan-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "home-interior/dining-room-interior",
+    "home-interior/indoor-space-planning",
+    "home-interior/living-room-interior",
+    "portfolio/living-spaces"
+   ]
+  },
+  {
+   "key": "living-double-height",
+   "alt": "Double-height living room with warm evening lighting",
+   "categories": [
+    "living",
+    "lights"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1564078516393-cf04bd966897",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/living-double-height-d.webp",
+    "t": "assets/images/living-double-height-t.webp",
+    "m": "assets/images/living-double-height-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    3000
+   ],
+   "used_for": [
+    "*/lights-works",
+    "home-interior/living-room-interior",
+    "portfolio/living-spaces"
+   ]
+  },
+  {
+   "key": "living-coffered",
+   "alt": "Living room with coffered false ceiling and built-in shelves",
+   "categories": [
+    "living",
+    "ceiling"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1598928506311-c55ded91a20c",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/living-coffered-d.webp",
+    "t": "assets/images/living-coffered-t.webp",
+    "m": "assets/images/living-coffered-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "*/false-ceiling",
+    "home-interior/living-room-interior",
+    "portfolio/living-spaces"
+   ]
+  },
+  {
+   "key": "living-grey-tv",
+   "alt": "Grey living room with media wall shelving",
+   "categories": [
+    "living",
+    "tv"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1600121848594-d8644e57abab",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/living-grey-tv-d.webp",
+    "t": "assets/images/living-grey-tv-t.webp",
+    "m": "assets/images/living-grey-tv-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "home-interior/living-room-interior",
+    "home-interior/tv-unit",
+    "portfolio/living-spaces"
+   ]
+  },
+  {
+   "key": "living-sunny-tan",
+   "alt": "Sunny living room with gallery wall and tan sofa",
+   "categories": [
+    "living",
+    "style",
+    "wall"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/living-sunny-tan-d.webp",
+    "t": "assets/images/living-sunny-tan-t.webp",
+    "m": "assets/images/living-sunny-tan-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1500
+   ],
+   "used_for": [
+    "*/wall-designs",
+    "home-interior/interior-style",
+    "home-interior/living-room-interior",
+    "home-interior/wallpaper-design (closest match: feature walls)",
+    "portfolio/living-spaces"
+   ]
+  },
+  {
+   "key": "living-wood-tv-wall",
+   "alt": "Living room with wooden TV feature wall and curved sofa",
+   "categories": [
+    "living",
+    "tv",
+    "wall"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/living-wood-tv-wall-d.webp",
+    "t": "assets/images/living-wood-tv-wall-t.webp",
+    "m": "assets/images/living-wood-tv-wall-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1360
+   ],
+   "used_for": [
+    "*/wall-designs",
+    "home-interior/living-room-interior",
+    "home-interior/tv-unit",
+    "home-interior/wallpaper-design (closest match: feature walls)",
+    "portfolio/living-spaces"
+   ]
+  },
+  {
+   "key": "living-kitchen-open",
+   "alt": "Open living, dining and kitchen with warm wood accents",
+   "categories": [
+    "living",
+    "dining",
+    "indoor"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1604014237800-1c9102c219da",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/living-kitchen-open-d.webp",
+    "t": "assets/images/living-kitchen-open-t.webp",
+    "m": "assets/images/living-kitchen-open-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "home-interior/dining-room-interior",
+    "home-interior/indoor-space-planning",
+    "home-interior/living-room-interior",
+    "portfolio/living-spaces"
+   ]
+  },
+  {
+   "key": "living-neutral-round",
+   "alt": "Neutral living room with round mirror and soft furnishings",
+   "categories": [
+    "living",
+    "style"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/living-neutral-round-d.webp",
+    "t": "assets/images/living-neutral-round-t.webp",
+    "m": "assets/images/living-neutral-round-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1125
+   ],
+   "used_for": [
+    "home-interior/interior-style",
+    "home-interior/living-room-interior",
+    "portfolio/living-spaces"
+   ]
+  },
+  {
+   "key": "living-panoramic",
+   "alt": "Living room with panoramic window and low lounge seating",
+   "categories": [
+    "living",
+    "indoor"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/living-panoramic-d.webp",
+    "t": "assets/images/living-panoramic-t.webp",
+    "m": "assets/images/living-panoramic-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1055
+   ],
+   "used_for": [
+    "home-interior/indoor-space-planning",
+    "home-interior/living-room-interior",
+    "portfolio/living-spaces"
+   ]
+  },
+  {
+   "key": "living-mirror-arch",
+   "alt": "Living room with decorative round mirrors and cream sofa",
+   "categories": [
+    "living",
+    "wall"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1631679706909-1844bbd07221",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/living-mirror-arch-d.webp",
+    "t": "assets/images/living-mirror-arch-t.webp",
+    "m": "assets/images/living-mirror-arch-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1465
+   ],
+   "used_for": [
+    "*/wall-designs",
+    "home-interior/living-room-interior",
+    "home-interior/wallpaper-design (closest match: feature walls)",
+    "portfolio/living-spaces"
+   ]
+  },
+  {
+   "key": "living-green-wall",
+   "alt": "Living room with deep green painted accent wall",
+   "categories": [
+    "living",
+    "painting",
+    "wall"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1615873968403-89e068629265",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/living-green-wall-d.webp",
+    "t": "assets/images/living-green-wall-t.webp",
+    "m": "assets/images/living-green-wall-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1125
+   ],
+   "used_for": [
+    "*/wall-designs",
+    "home-interior/home-painting-services",
+    "home-interior/living-room-interior",
+    "home-interior/wallpaper-design (closest match: feature walls)",
+    "portfolio/living-spaces"
+   ]
+  },
+  {
+   "key": "living-yellow-chair",
+   "alt": "Minimal corner with yellow armchair and framed art",
+   "categories": [
+    "living",
+    "style",
+    "painting"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/living-yellow-chair-d.webp",
+    "t": "assets/images/living-yellow-chair-t.webp",
+    "m": "assets/images/living-yellow-chair-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1765
+   ],
+   "used_for": [
+    "home-interior/home-painting-services",
+    "home-interior/interior-style",
+    "home-interior/living-room-interior",
+    "portfolio/living-spaces"
+   ]
+  },
+  {
+   "key": "living-wood-panel",
+   "alt": "Lounge with charcoal sofa and timber wall panelling",
+   "categories": [
+    "living",
+    "wall"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1550581190-9c1c48d21d6c",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/living-wood-panel-d.webp",
+    "t": "assets/images/living-wood-panel-t.webp",
+    "m": "assets/images/living-wood-panel-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1434
+   ],
+   "used_for": [
+    "*/wall-designs",
+    "home-interior/living-room-interior",
+    "home-interior/wallpaper-design (closest match: feature walls)",
+    "portfolio/living-spaces"
+   ]
+  },
+  {
+   "key": "living-studio-loft",
+   "alt": "Bright studio apartment with lounge and dining space",
+   "categories": [
+    "living",
+    "indoor"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/living-studio-loft-d.webp",
+    "t": "assets/images/living-studio-loft-t.webp",
+    "m": "assets/images/living-studio-loft-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1334
+   ],
+   "used_for": [
+    "home-interior/indoor-space-planning",
+    "home-interior/living-room-interior",
+    "portfolio/living-spaces"
+   ]
+  },
+  {
+   "key": "lounge-designer",
+   "alt": "Designer lounge with sculptural chairs and floor lamp",
+   "categories": [
+    "living",
+    "style",
+    "office"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1524758631624-e2822e304c36",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/lounge-designer-d.webp",
+    "t": "assets/images/lounge-designer-t.webp",
+    "m": "assets/images/lounge-designer-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "home-interior/interior-style",
+    "home-interior/living-room-interior",
+    "office-interior",
+    "portfolio/living-spaces",
+    "portfolio/offices"
+   ]
+  },
+  {
+   "key": "bed-tufted",
+   "alt": "Bedroom with tufted headboard and upholstered bench",
+   "categories": [
+    "bedroom"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/bed-tufted-d.webp",
+    "t": "assets/images/bed-tufted-t.webp",
+    "m": "assets/images/bed-tufted-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "home-interior/bed-room-interior",
+    "portfolio/bedrooms",
+    "portfolio/wardrobes (closest match: bedrooms with wardrobes)"
+   ]
+  },
+  {
+   "key": "bed-orange-ottoman",
+   "alt": "Bedroom with orange ottomans and bold artwork",
+   "categories": [
+    "bedroom",
+    "painting"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1540518614846-7eded433c457",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/bed-orange-ottoman-d.webp",
+    "t": "assets/images/bed-orange-ottoman-t.webp",
+    "m": "assets/images/bed-orange-ottoman-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1354
+   ],
+   "used_for": [
+    "home-interior/bed-room-interior",
+    "home-interior/home-painting-services",
+    "portfolio/bedrooms",
+    "portfolio/wardrobes (closest match: bedrooms with wardrobes)"
+   ]
+  },
+  {
+   "key": "bed-boho-plants",
+   "alt": "Warm bedroom with patterned cushions and plants",
+   "categories": [
+    "bedroom"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1571508601891-ca5e7a713859",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/bed-boho-plants-d.webp",
+    "t": "assets/images/bed-boho-plants-t.webp",
+    "m": "assets/images/bed-boho-plants-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "home-interior/bed-room-interior",
+    "portfolio/bedrooms",
+    "portfolio/wardrobes (closest match: bedrooms with wardrobes)"
+   ]
+  },
+  {
+   "key": "bed-white-classic",
+   "alt": "Classic white bedroom with layered bedding",
+   "categories": [
+    "bedroom"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/bed-white-classic-d.webp",
+    "t": "assets/images/bed-white-classic-t.webp",
+    "m": "assets/images/bed-white-classic-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "home-interior/bed-room-interior",
+    "portfolio/bedrooms",
+    "portfolio/wardrobes (closest match: bedrooms with wardrobes)"
+   ]
+  },
+  {
+   "key": "bed-sage",
+   "alt": "Calm bedroom with grey bedding and orange accents",
+   "categories": [
+    "bedroom"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1615874959474-d609969a20ed",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/bed-sage-d.webp",
+    "t": "assets/images/bed-sage-t.webp",
+    "m": "assets/images/bed-sage-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    2000
+   ],
+   "used_for": [
+    "home-interior/bed-room-interior",
+    "portfolio/bedrooms",
+    "portfolio/wardrobes (closest match: bedrooms with wardrobes)"
+   ]
+  },
+  {
+   "key": "bed-luxe-rug",
+   "alt": "Luxurious bedroom with patterned rug and framed art",
+   "categories": [
+    "bedroom"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1617098900591-3f90928e8c54",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/bed-luxe-rug-d.webp",
+    "t": "assets/images/bed-luxe-rug-t.webp",
+    "m": "assets/images/bed-luxe-rug-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    2500
+   ],
+   "used_for": [
+    "home-interior/bed-room-interior",
+    "portfolio/bedrooms",
+    "portfolio/wardrobes (closest match: bedrooms with wardrobes)"
+   ]
+  },
+  {
+   "key": "bed-black-wall",
+   "alt": "Bedroom with black feature wall and large window",
+   "categories": [
+    "bedroom",
+    "wall"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1617104678098-de229db51175",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/bed-black-wall-d.webp",
+    "t": "assets/images/bed-black-wall-t.webp",
+    "m": "assets/images/bed-black-wall-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1270
+   ],
+   "used_for": [
+    "*/wall-designs",
+    "home-interior/bed-room-interior",
+    "home-interior/wallpaper-design (closest match: feature walls)",
+    "portfolio/bedrooms",
+    "portfolio/wardrobes (closest match: bedrooms with wardrobes)"
+   ]
+  },
+  {
+   "key": "bed-grey-rug",
+   "alt": "Spacious grey bedroom with rug and seating",
+   "categories": [
+    "bedroom"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1560185893-a55cbc8c57e8",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/bed-grey-rug-d.webp",
+    "t": "assets/images/bed-grey-rug-t.webp",
+    "m": "assets/images/bed-grey-rug-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "home-interior/bed-room-interior",
+    "portfolio/bedrooms",
+    "portfolio/wardrobes (closest match: bedrooms with wardrobes)"
+   ]
+  },
+  {
+   "key": "bed-glass-suite",
+   "alt": "Master suite with glass partition and timber platform bed",
+   "categories": [
+    "bedroom",
+    "partition"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/bed-glass-suite-d.webp",
+    "t": "assets/images/bed-glass-suite-t.webp",
+    "m": "assets/images/bed-glass-suite-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "*/cabin-and-partitions",
+    "home-interior/bed-room-interior",
+    "portfolio/bedrooms",
+    "portfolio/wardrobes (closest match: bedrooms with wardrobes)"
+   ]
+  },
+  {
+   "key": "bed-hotel-classic",
+   "alt": "Hotel-style bedroom with curtains and settee",
+   "categories": [
+    "bedroom",
+    "commercial"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/bed-hotel-classic-d.webp",
+    "t": "assets/images/bed-hotel-classic-t.webp",
+    "m": "assets/images/bed-hotel-classic-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1500
+   ],
+   "used_for": [
+    "commercial-interior",
+    "home-interior/bed-room-interior",
+    "portfolio/bedrooms",
+    "portfolio/wardrobes (closest match: bedrooms with wardrobes)"
+   ]
+  },
+  {
+   "key": "bed-velvet",
+   "alt": "Bedroom with grey velvet bed and geometric rug",
+   "categories": [
+    "bedroom"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1616594039964-ae9021a400a0",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/bed-velvet-d.webp",
+    "t": "assets/images/bed-velvet-t.webp",
+    "m": "assets/images/bed-velvet-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    2000
+   ],
+   "used_for": [
+    "home-interior/bed-room-interior",
+    "portfolio/bedrooms",
+    "portfolio/wardrobes (closest match: bedrooms with wardrobes)"
+   ]
+  },
+  {
+   "key": "bed-wood-platform",
+   "alt": "Minimal bedroom with timber platform bed",
+   "categories": [
+    "bedroom",
+    "flooring"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1617325247661-675ab4b64ae2",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/bed-wood-platform-d.webp",
+    "t": "assets/images/bed-wood-platform-t.webp",
+    "m": "assets/images/bed-wood-platform-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "*/flooring-designs",
+    "home-interior/bed-room-interior",
+    "portfolio/bedrooms",
+    "portfolio/wardrobes (closest match: bedrooms with wardrobes)"
+   ]
+  },
+  {
+   "key": "dining-green-chairs",
+   "alt": "Dining room with green chairs and round mirror",
+   "categories": [
+    "dining",
+    "crockery"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1617806118233-18e1de247200",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/dining-green-chairs-d.webp",
+    "t": "assets/images/dining-green-chairs-t.webp",
+    "m": "assets/images/dining-green-chairs-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1125
+   ],
+   "used_for": [
+    "home-interior/crockery-unit",
+    "home-interior/dining-room-interior"
+   ]
+  },
+  {
+   "key": "dining-plants",
+   "alt": "Dining nook with plants and woven pendant",
+   "categories": [
+    "dining"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1618220179428-22790b461013",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/dining-plants-d.webp",
+    "t": "assets/images/dining-plants-t.webp",
+    "m": "assets/images/dining-plants-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    3556
+   ],
+   "used_for": [
+    "home-interior/dining-room-interior"
+   ]
+  },
+  {
+   "key": "dining-boardroom-view",
+   "alt": "Long timber table with city view",
+   "categories": [
+    "dining",
+    "office"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1517502884422-41eaead166d4",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/dining-boardroom-view-d.webp",
+    "t": "assets/images/dining-boardroom-view-t.webp",
+    "m": "assets/images/dining-boardroom-view-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1600
+   ],
+   "used_for": [
+    "home-interior/dining-room-interior",
+    "office-interior",
+    "portfolio/offices"
+   ]
+  },
+  {
+   "key": "bath-checker",
+   "alt": "Bathroom with checkerboard floor and white fixtures",
+   "categories": [
+    "bathroom",
+    "flooring"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/bath-checker-d.webp",
+    "t": "assets/images/bath-checker-t.webp",
+    "m": "assets/images/bath-checker-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    2998
+   ],
+   "used_for": [
+    "*/flooring-designs",
+    "home-interior/bathroom-interior"
+   ]
+  },
+  {
+   "key": "bath-glass-shower",
+   "alt": "Bathroom with frameless glass shower and vanity",
+   "categories": [
+    "bathroom",
+    "glazing"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/bath-glass-shower-d.webp",
+    "t": "assets/images/bath-glass-shower-t.webp",
+    "m": "assets/images/bath-glass-shower-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "*/glazing-cladding",
+    "home-interior/bathroom-interior"
+   ]
+  },
+  {
+   "key": "bath-freestanding",
+   "alt": "Spa bathroom with freestanding tub and plants",
+   "categories": [
+    "bathroom"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1620626011761-996317b8d101",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/bath-freestanding-d.webp",
+    "t": "assets/images/bath-freestanding-t.webp",
+    "m": "assets/images/bath-freestanding-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1335
+   ],
+   "used_for": [
+    "home-interior/bathroom-interior"
+   ]
+  },
+  {
+   "key": "wardrobe-walkin",
+   "alt": "Open walk-in wardrobe with hanging rails and shelves",
+   "categories": [
+    "wardrobe"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/wardrobe-walkin-d.webp",
+    "t": "assets/images/wardrobe-walkin-t.webp",
+    "m": "assets/images/wardrobe-walkin-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "home-interior/wardrobes-and-loft",
+    "portfolio/wardrobes"
+   ]
+  },
+  {
+   "key": "wardrobe-tall-unit",
+   "alt": "Tall wall-mounted storage unit with open shelves",
+   "categories": [
+    "wardrobe",
+    "crockery"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1595428774223-ef52624120d2",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/wardrobe-tall-unit-d.webp",
+    "t": "assets/images/wardrobe-tall-unit-t.webp",
+    "m": "assets/images/wardrobe-tall-unit-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    3001
+   ],
+   "used_for": [
+    "home-interior/crockery-unit",
+    "home-interior/wardrobes-and-loft",
+    "portfolio/wardrobes"
+   ]
+  },
+  {
+   "key": "wood-ceiling-hall",
+   "alt": "Entry with slatted timber ceiling and herringbone floor",
+   "categories": [
+    "ceiling",
+    "flooring",
+    "style"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/wood-ceiling-hall-d.webp",
+    "t": "assets/images/wood-ceiling-hall-t.webp",
+    "m": "assets/images/wood-ceiling-hall-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    3556
+   ],
+   "used_for": [
+    "*/false-ceiling",
+    "*/flooring-designs",
+    "home-interior/interior-style"
+   ]
+  },
+  {
+   "key": "study-green",
+   "alt": "Home study with green wall and timber desk",
+   "categories": [
+    "indoor",
+    "painting"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1600494603989-9650cf6ddd3d",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/study-green-d.webp",
+    "t": "assets/images/study-green-t.webp",
+    "m": "assets/images/study-green-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1500
+   ],
+   "used_for": [
+    "home-interior/home-painting-services",
+    "home-interior/indoor-space-planning"
+   ]
+  },
+  {
+   "key": "sofa-green",
+   "alt": "Green velvet sofa against a white wall",
+   "categories": [
+    "style"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/sofa-green-d.webp",
+    "t": "assets/images/sofa-green-t.webp",
+    "m": "assets/images/sofa-green-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "home-interior/interior-style"
+   ]
+  },
+  {
+   "key": "ext-timber-house",
+   "alt": "Modern house exterior with timber cladding",
+   "categories": [
+    "outdoor",
+    "cladding"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/ext-timber-house-d.webp",
+    "t": "assets/images/ext-timber-house-t.webp",
+    "m": "assets/images/ext-timber-house-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "*/glazing-cladding",
+    "home-interior/outdoor-utility-area-space-planning"
+   ]
+  },
+  {
+   "key": "ext-pool-glass",
+   "alt": "Glass-walled home opening onto a pool deck",
+   "categories": [
+    "outdoor",
+    "glazing"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1600573472550-8090b5e0745e",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/ext-pool-glass-d.webp",
+    "t": "assets/images/ext-pool-glass-t.webp",
+    "m": "assets/images/ext-pool-glass-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "*/glazing-cladding",
+    "home-interior/outdoor-utility-area-space-planning"
+   ]
+  },
+  {
+   "key": "ext-tree-house",
+   "alt": "Contemporary home with large tree and lit interiors",
+   "categories": [
+    "outdoor"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/ext-tree-house-d.webp",
+    "t": "assets/images/ext-tree-house-t.webp",
+    "m": "assets/images/ext-tree-house-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "home-interior/outdoor-utility-area-space-planning"
+   ]
+  },
+  {
+   "key": "ext-dark-cladding",
+   "alt": "Dark-clad modern facade with warm lighting",
+   "categories": [
+    "outdoor",
+    "cladding"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1600585154526-990dced4db0d",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/ext-dark-cladding-d.webp",
+    "t": "assets/images/ext-dark-cladding-t.webp",
+    "m": "assets/images/ext-dark-cladding-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    3000
+   ],
+   "used_for": [
+    "*/glazing-cladding",
+    "home-interior/outdoor-utility-area-space-planning"
+   ]
+  },
+  {
+   "key": "ext-dusk",
+   "alt": "Modern home exterior at dusk with garden",
+   "categories": [
+    "outdoor",
+    "lights"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1600585154363-67eb9e2e2099",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/ext-dusk-d.webp",
+    "t": "assets/images/ext-dusk-t.webp",
+    "m": "assets/images/ext-dusk-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "*/lights-works",
+    "home-interior/outdoor-utility-area-space-planning"
+   ]
+  },
+  {
+   "key": "ext-brick-facade",
+   "alt": "Contemporary facade with brick-red cladding panels",
+   "categories": [
+    "outdoor",
+    "cladding"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/ext-brick-facade-d.webp",
+    "t": "assets/images/ext-brick-facade-t.webp",
+    "m": "assets/images/ext-brick-facade-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1677
+   ],
+   "used_for": [
+    "*/glazing-cladding",
+    "home-interior/outdoor-utility-area-space-planning"
+   ]
+  },
+  {
+   "key": "ext-terrace",
+   "alt": "White terrace home with rooftop garden",
+   "categories": [
+    "outdoor"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/ext-terrace-d.webp",
+    "t": "assets/images/ext-terrace-t.webp",
+    "m": "assets/images/ext-terrace-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "home-interior/outdoor-utility-area-space-planning"
+   ]
+  },
+  {
+   "key": "office-glass-corridor",
+   "alt": "Office corridor with full-height glass partitions",
+   "categories": [
+    "office",
+    "glazing",
+    "partition",
+    "door"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1497366216548-37526070297c",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/office-glass-corridor-d.webp",
+    "t": "assets/images/office-glass-corridor-t.webp",
+    "m": "assets/images/office-glass-corridor-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1335
+   ],
+   "used_for": [
+    "*/cabin-and-partitions",
+    "*/door-system",
+    "*/glazing-cladding",
+    "office-interior",
+    "portfolio/offices"
+   ]
+  },
+  {
+   "key": "office-industrial",
+   "alt": "Industrial office with glass walls and exposed ceiling",
+   "categories": [
+    "office",
+    "glazing",
+    "ceiling"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1497366811353-6870744d04b2",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/office-industrial-d.webp",
+    "t": "assets/images/office-industrial-t.webp",
+    "m": "assets/images/office-industrial-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1335
+   ],
+   "used_for": [
+    "*/false-ceiling",
+    "*/glazing-cladding",
+    "office-interior",
+    "portfolio/offices"
+   ]
+  },
+  {
+   "key": "office-window-desk",
+   "alt": "Office desk by floor-to-ceiling windows with plants",
+   "categories": [
+    "office",
+    "glazing"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1497215728101-856f4ea42174",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/office-window-desk-d.webp",
+    "t": "assets/images/office-window-desk-t.webp",
+    "m": "assets/images/office-window-desk-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "*/glazing-cladding",
+    "office-interior",
+    "portfolio/offices"
+   ]
+  },
+  {
+   "key": "office-imac-desk",
+   "alt": "Workstation with computer near city-view window",
+   "categories": [
+    "office",
+    "network"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1497215842964-222b430dc094",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/office-imac-desk-d.webp",
+    "t": "assets/images/office-imac-desk-t.webp",
+    "m": "assets/images/office-imac-desk-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "*/network-control",
+    "office-interior",
+    "portfolio/offices"
+   ]
+  },
+  {
+   "key": "office-open-floor",
+   "alt": "Large open-plan office floor with workstations",
+   "categories": [
+    "office",
+    "lights",
+    "flooring"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/office-open-floor-d.webp",
+    "t": "assets/images/office-open-floor-t.webp",
+    "m": "assets/images/office-open-floor-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "*/flooring-designs",
+    "*/lights-works",
+    "office-interior",
+    "portfolio/offices"
+   ]
+  },
+  {
+   "key": "office-cafe-floor",
+   "alt": "Collaborative office with cafe-style seating",
+   "categories": [
+    "office",
+    "lights"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1527192491265-7e15c55b1ed2",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/office-cafe-floor-d.webp",
+    "t": "assets/images/office-cafe-floor-t.webp",
+    "m": "assets/images/office-cafe-floor-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "*/lights-works",
+    "office-interior",
+    "portfolio/offices"
+   ]
+  },
+  {
+   "key": "office-ducted",
+   "alt": "Open office with exposed ducting and long desks",
+   "categories": [
+    "office",
+    "hvac",
+    "ceiling"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1531973576160-7125cd663d86",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/office-ducted-d.webp",
+    "t": "assets/images/office-ducted-t.webp",
+    "m": "assets/images/office-ducted-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1334
+   ],
+   "used_for": [
+    "*/false-ceiling",
+    "*/havc-works",
+    "office-interior",
+    "portfolio/offices"
+   ]
+  },
+  {
+   "key": "office-meeting-team",
+   "alt": "Team meeting around a timber table in an office",
+   "categories": [
+    "office",
+    "vc"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1556761175-b413da4baf72",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/office-meeting-team-d.webp",
+    "t": "assets/images/office-meeting-team-t.webp",
+    "m": "assets/images/office-meeting-team-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1500
+   ],
+   "used_for": [
+    "*/video-conferencing-works",
+    "office-interior",
+    "portfolio/offices"
+   ]
+  },
+  {
+   "key": "office-lounge-ceiling",
+   "alt": "Office lounge with cassette AC and pendant lights",
+   "categories": [
+    "office",
+    "hvac",
+    "lights",
+    "ceiling"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1600508774634-4e11d34730e2",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/office-lounge-ceiling-d.webp",
+    "t": "assets/images/office-lounge-ceiling-t.webp",
+    "m": "assets/images/office-lounge-ceiling-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "*/false-ceiling",
+    "*/havc-works",
+    "*/lights-works",
+    "office-interior",
+    "portfolio/offices"
+   ]
+  },
+  {
+   "key": "office-bright-lobby",
+   "alt": "Bright office lobby with circular light and plants",
+   "categories": [
+    "office",
+    "lights",
+    "commercial"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1604328698692-f76ea9498e76",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/office-bright-lobby-d.webp",
+    "t": "assets/images/office-bright-lobby-t.webp",
+    "m": "assets/images/office-bright-lobby-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "*/lights-works",
+    "commercial-interior",
+    "office-interior",
+    "portfolio/offices"
+   ]
+  },
+  {
+   "key": "office-bulb-lights",
+   "alt": "Office with exposed bulb lighting over workstations",
+   "categories": [
+    "office",
+    "lights"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1606857521015-7f9fcf423740",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/office-bulb-lights-d.webp",
+    "t": "assets/images/office-bulb-lights-t.webp",
+    "m": "assets/images/office-bulb-lights-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "*/lights-works",
+    "office-interior",
+    "portfolio/offices"
+   ]
+  },
+  {
+   "key": "office-huddle",
+   "alt": "Huddle area with team discussion near glass wall",
+   "categories": [
+    "office",
+    "partition"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1568992687947-868a62a9f521",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/office-huddle-d.webp",
+    "t": "assets/images/office-huddle-t.webp",
+    "m": "assets/images/office-huddle-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1125
+   ],
+   "used_for": [
+    "*/cabin-and-partitions",
+    "office-interior",
+    "portfolio/offices"
+   ]
+  },
+  {
+   "key": "office-lounge-seating",
+   "alt": "Office waiting lounge with armchairs and glass walls",
+   "categories": [
+    "office",
+    "glazing",
+    "commercial"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1503174971373-b1f69850bded",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/office-lounge-seating-d.webp",
+    "t": "assets/images/office-lounge-seating-t.webp",
+    "m": "assets/images/office-lounge-seating-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1272
+   ],
+   "used_for": [
+    "*/glazing-cladding",
+    "commercial-interior",
+    "office-interior",
+    "portfolio/offices"
+   ]
+  },
+  {
+   "key": "shop-apparel",
+   "alt": "Apparel boutique with display tables and shelving",
+   "categories": [
+    "commercial",
+    "retail"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1441986300917-64674bd600d8",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/shop-apparel-d.webp",
+    "t": "assets/images/shop-apparel-t.webp",
+    "m": "assets/images/shop-apparel-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1335
+   ],
+   "used_for": [
+    "commercial-interior"
+   ]
+  },
+  {
+   "key": "cafe-counter",
+   "alt": "Cafe counter with pendant lights and menu board",
+   "categories": [
+    "commercial",
+    "cafe",
+    "lights"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1453614512568-c4024d13c247",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/cafe-counter-d.webp",
+    "t": "assets/images/cafe-counter-t.webp",
+    "m": "assets/images/cafe-counter-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1125
+   ],
+   "used_for": [
+    "*/lights-works",
+    "commercial-interior"
+   ]
+  },
+  {
+   "key": "cafe-sign",
+   "alt": "Cafe interior with neon sign and pendant lamps",
+   "categories": [
+    "commercial",
+    "cafe"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/cafe-sign-d.webp",
+    "t": "assets/images/cafe-sign-t.webp",
+    "m": "assets/images/cafe-sign-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1322
+   ],
+   "used_for": [
+    "commercial-interior"
+   ]
+  },
+  {
+   "key": "cafe-seating",
+   "alt": "Cafe seating with plants and industrial ceiling",
+   "categories": [
+    "commercial",
+    "cafe",
+    "ceiling"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1554118811-1e0d58224f24",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/cafe-seating-d.webp",
+    "t": "assets/images/cafe-seating-t.webp",
+    "m": "assets/images/cafe-seating-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1371
+   ],
+   "used_for": [
+    "*/false-ceiling",
+    "commercial-interior"
+   ]
+  },
+  {
+   "key": "restaurant-front",
+   "alt": "Restaurant storefront with outdoor seating",
+   "categories": [
+    "commercial",
+    "cafe",
+    "door"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1559925393-8be0ec4767c8",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/restaurant-front-d.webp",
+    "t": "assets/images/restaurant-front-t.webp",
+    "m": "assets/images/restaurant-front-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "*/door-system",
+    "commercial-interior"
+   ]
+  },
+  {
+   "key": "gym-dumbbells",
+   "alt": "Gym with dumbbell racks and mirrors",
+   "categories": [
+    "commercial",
+    "gym"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/gym-dumbbells-d.webp",
+    "t": "assets/images/gym-dumbbells-t.webp",
+    "m": "assets/images/gym-dumbbells-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "commercial-interior"
+   ]
+  },
+  {
+   "key": "gym-bright",
+   "alt": "Bright gym with cardio machines",
+   "categories": [
+    "commercial",
+    "gym",
+    "flooring"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1540497077202-7c8a3999166f",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/gym-bright-d.webp",
+    "t": "assets/images/gym-bright-t.webp",
+    "m": "assets/images/gym-bright-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "*/flooring-designs",
+    "commercial-interior"
+   ]
+  },
+  {
+   "key": "gym-dark",
+   "alt": "Dark-themed gym with treadmills by windows",
+   "categories": [
+    "commercial",
+    "gym"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1571902943202-507ec2618e8f",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/gym-dark-d.webp",
+    "t": "assets/images/gym-dark-t.webp",
+    "m": "assets/images/gym-dark-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1498
+   ],
+   "used_for": [
+    "commercial-interior"
+   ]
+  },
+  {
+   "key": "hospital-ward",
+   "alt": "Clean hospital ward with beds and curtains",
+   "categories": [
+    "commercial",
+    "health"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1538108149393-fbbd81895907",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/hospital-ward-d.webp",
+    "t": "assets/images/hospital-ward-t.webp",
+    "m": "assets/images/hospital-ward-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1251
+   ],
+   "used_for": [
+    "commercial-interior"
+   ]
+  },
+  {
+   "key": "clinic-dental",
+   "alt": "Dental clinic treatment room",
+   "categories": [
+    "commercial",
+    "health"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1629909613654-28e377c37b09",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/clinic-dental-d.webp",
+    "t": "assets/images/clinic-dental-t.webp",
+    "m": "assets/images/clinic-dental-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1337
+   ],
+   "used_for": [
+    "commercial-interior"
+   ]
+  },
+  {
+   "key": "supermarket-aisle",
+   "alt": "Supermarket aisle with stocked shelves and chillers",
+   "categories": [
+    "commercial",
+    "retail",
+    "lights"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1604719312566-8912e9227c6a",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/supermarket-aisle-d.webp",
+    "t": "assets/images/supermarket-aisle-t.webp",
+    "m": "assets/images/supermarket-aisle-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1500
+   ],
+   "used_for": [
+    "*/lights-works",
+    "commercial-interior"
+   ]
+  },
+  {
+   "key": "building-commercial",
+   "alt": "Commercial brick building with entrance canopy",
+   "categories": [
+    "commercial",
+    "cladding"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1586773860418-d37222d8fce3",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/building-commercial-d.webp",
+    "t": "assets/images/building-commercial-t.webp",
+    "m": "assets/images/building-commercial-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1330
+   ],
+   "used_for": [
+    "*/glazing-cladding",
+    "commercial-interior"
+   ]
+  },
+  {
+   "key": "smart-lock",
+   "alt": "Smart door lock controlled from a phone",
+   "categories": [
+    "access",
+    "door"
+   ],
+   "source": "Unsplash",
+   "source_url": "https://images.unsplash.com/photo-1558002038-1055907df827",
+   "license": "Unsplash License",
+   "files": {
+    "d": "assets/images/smart-lock-d.webp",
+    "t": "assets/images/smart-lock-t.webp",
+    "m": "assets/images/smart-lock-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "*/access-control-system",
+    "*/door-system"
+   ]
+  },
+  {
+   "key": "pooja-mandap",
+   "alt": "Decorated pooja space with carved panels and brass lamps",
+   "categories": [
+    "pooja"
+   ],
+   "source": "Pexels",
+   "source_url": "https://images.pexels.com/photos/34056580/pexels-photo-34056580.jpeg",
+   "license": "Pexels License",
+   "files": {
+    "d": "assets/images/pooja-mandap-d.webp",
+    "t": "assets/images/pooja-mandap-t.webp",
+    "m": "assets/images/pooja-mandap-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "portfolio/pooja-shelves"
+   ]
+  },
+  {
+   "key": "pooja-brass-lamp",
+   "alt": "Traditional brass oil lamp in a home pooja shelf",
+   "categories": [
+    "pooja"
+   ],
+   "source": "Pexels",
+   "source_url": "https://images.pexels.com/photos/34056592/pexels-photo-34056592.jpeg",
+   "license": "Pexels License",
+   "files": {
+    "d": "assets/images/pooja-brass-lamp-d.webp",
+    "t": "assets/images/pooja-brass-lamp-t.webp",
+    "m": "assets/images/pooja-brass-lamp-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "portfolio/pooja-shelves"
+   ]
+  },
+  {
+   "key": "pooja-lamp-tiers",
+   "alt": "Tiered brass lamps arranged for prayer",
+   "categories": [
+    "pooja"
+   ],
+   "source": "Pexels",
+   "source_url": "https://images.pexels.com/photos/34899896/pexels-photo-34899896.jpeg",
+   "license": "Pexels License",
+   "files": {
+    "d": "assets/images/pooja-lamp-tiers-d.webp",
+    "t": "assets/images/pooja-lamp-tiers-t.webp",
+    "m": "assets/images/pooja-lamp-tiers-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "portfolio/pooja-shelves"
+   ]
+  },
+  {
+   "key": "pooja-diya",
+   "alt": "Lit brass diya glowing in a dark room",
+   "categories": [
+    "pooja",
+    "lights"
+   ],
+   "source": "Pexels",
+   "source_url": "https://images.pexels.com/photos/9743110/pexels-photo-9743110.jpeg",
+   "license": "Pexels License",
+   "files": {
+    "d": "assets/images/pooja-diya-d.webp",
+    "t": "assets/images/pooja-diya-t.webp",
+    "m": "assets/images/pooja-diya-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    3000
+   ],
+   "used_for": [
+    "*/lights-works",
+    "portfolio/pooja-shelves"
+   ]
+  },
+  {
+   "key": "cctv-camera",
+   "alt": "Ceiling-mounted CCTV camera in a building",
+   "categories": [
+    "cctv"
+   ],
+   "source": "Pexels",
+   "source_url": "https://images.pexels.com/photos/5589597/pexels-photo-5589597.jpeg",
+   "license": "Pexels License",
+   "files": {
+    "d": "assets/images/cctv-camera-d.webp",
+    "t": "assets/images/cctv-camera-t.webp",
+    "m": "assets/images/cctv-camera-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "*/cctv"
+   ]
+  },
+  {
+   "key": "paint-roller-white",
+   "alt": "Paint roller applying fresh white paint",
+   "categories": [
+    "painting"
+   ],
+   "source": "Pexels",
+   "source_url": "https://images.pexels.com/photos/5691692/pexels-photo-5691692.jpeg",
+   "license": "Pexels License",
+   "files": {
+    "d": "assets/images/paint-roller-white-d.webp",
+    "t": "assets/images/paint-roller-white-t.webp",
+    "m": "assets/images/paint-roller-white-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    2995
+   ],
+   "used_for": [
+    "home-interior/home-painting-services"
+   ]
+  },
+  {
+   "key": "painter-wall",
+   "alt": "Painter rolling a fresh coat on an interior wall",
+   "categories": [
+    "painting"
+   ],
+   "source": "Pexels",
+   "source_url": "https://images.pexels.com/photos/6474471/pexels-photo-6474471.jpeg",
+   "license": "Pexels License",
+   "files": {
+    "d": "assets/images/painter-wall-d.webp",
+    "t": "assets/images/painter-wall-t.webp",
+    "m": "assets/images/painter-wall-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "home-interior/home-painting-services"
+   ]
+  },
+  {
+   "key": "paint-roller-grey",
+   "alt": "Painting a grey accent wall with a roller",
+   "categories": [
+    "painting"
+   ],
+   "source": "Pexels",
+   "source_url": "https://images.pexels.com/photos/6764282/pexels-photo-6764282.jpeg",
+   "license": "Pexels License",
+   "files": {
+    "d": "assets/images/paint-roller-grey-d.webp",
+    "t": "assets/images/paint-roller-grey-t.webp",
+    "m": "assets/images/paint-roller-grey-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    2996
+   ],
+   "used_for": [
+    "home-interior/home-painting-services"
+   ]
+  },
+  {
+   "key": "switchboard-open",
+   "alt": "Electrical junction box with organised wiring",
+   "categories": [
+    "electrical"
+   ],
+   "source": "Pexels",
+   "source_url": "https://images.pexels.com/photos/8488059/pexels-photo-8488059.jpeg",
+   "license": "Pexels License",
+   "files": {
+    "d": "assets/images/switchboard-open-d.webp",
+    "t": "assets/images/switchboard-open-t.webp",
+    "m": "assets/images/switchboard-open-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1500
+   ],
+   "used_for": [
+    "home-interior/electrical-and-plumbing-work"
+   ]
+  },
+  {
+   "key": "switchboard-wiring",
+   "alt": "Wiring inside a wall-mounted electrical box",
+   "categories": [
+    "electrical"
+   ],
+   "source": "Pexels",
+   "source_url": "https://images.pexels.com/photos/8488029/pexels-photo-8488029.jpeg",
+   "license": "Pexels License",
+   "files": {
+    "d": "assets/images/switchboard-wiring-d.webp",
+    "t": "assets/images/switchboard-wiring-t.webp",
+    "m": "assets/images/switchboard-wiring-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1500
+   ],
+   "used_for": [
+    "home-interior/electrical-and-plumbing-work"
+   ]
+  },
+  {
+   "key": "conference-screen",
+   "alt": "Conference room with oval table and wall-mounted screen",
+   "categories": [
+    "vc",
+    "office"
+   ],
+   "source": "Pexels",
+   "source_url": "https://images.pexels.com/photos/236730/pexels-photo-236730.jpeg",
+   "license": "Pexels License",
+   "files": {
+    "d": "assets/images/conference-screen-d.webp",
+    "t": "assets/images/conference-screen-t.webp",
+    "m": "assets/images/conference-screen-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1500
+   ],
+   "used_for": [
+    "*/video-conferencing-works",
+    "office-interior",
+    "portfolio/offices"
+   ]
+  },
+  {
+   "key": "conference-modern",
+   "alt": "Modern conference room with display and timber table",
+   "categories": [
+    "vc",
+    "office"
+   ],
+   "source": "Pexels",
+   "source_url": "https://images.pexels.com/photos/6949365/pexels-photo-6949365.jpeg",
+   "license": "Pexels License",
+   "files": {
+    "d": "assets/images/conference-modern-d.webp",
+    "t": "assets/images/conference-modern-t.webp",
+    "m": "assets/images/conference-modern-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    3000
+   ],
+   "used_for": [
+    "*/video-conferencing-works",
+    "office-interior",
+    "portfolio/offices"
+   ]
+  },
+  {
+   "key": "training-room",
+   "alt": "Training room with projector screen and chairs",
+   "categories": [
+    "vc",
+    "commercial"
+   ],
+   "source": "Pexels",
+   "source_url": "https://images.pexels.com/photos/8761301/pexels-photo-8761301.jpeg",
+   "license": "Pexels License",
+   "files": {
+    "d": "assets/images/training-room-d.webp",
+    "t": "assets/images/training-room-t.webp",
+    "m": "assets/images/training-room-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1335
+   ],
+   "used_for": [
+    "*/video-conferencing-works",
+    "commercial-interior"
+   ]
+  },
+  {
+   "key": "network-fibre",
+   "alt": "Fibre network cables patched into a server switch",
+   "categories": [
+    "network"
+   ],
+   "source": "Pexels",
+   "source_url": "https://images.pexels.com/photos/2881229/pexels-photo-2881229.jpeg",
+   "license": "Pexels License",
+   "files": {
+    "d": "assets/images/network-fibre-d.webp",
+    "t": "assets/images/network-fibre-t.webp",
+    "m": "assets/images/network-fibre-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1331
+   ],
+   "used_for": [
+    "*/network-control"
+   ]
+  },
+  {
+   "key": "network-patch",
+   "alt": "Neatly patched network cables in a rack",
+   "categories": [
+    "network"
+   ],
+   "source": "Pexels",
+   "source_url": "https://images.pexels.com/photos/5073493/pexels-photo-5073493.jpeg",
+   "license": "Pexels License",
+   "files": {
+    "d": "assets/images/network-patch-d.webp",
+    "t": "assets/images/network-patch-t.webp",
+    "m": "assets/images/network-patch-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1331
+   ],
+   "used_for": [
+    "*/network-control"
+   ]
+  },
+  {
+   "key": "fire-extinguishers",
+   "alt": "Fire extinguishers mounted on a white wall",
+   "categories": [
+    "fire"
+   ],
+   "source": "Pexels",
+   "source_url": "https://images.pexels.com/photos/12072478/pexels-photo-12072478.jpeg",
+   "license": "Pexels License",
+   "files": {
+    "d": "assets/images/fire-extinguishers-d.webp",
+    "t": "assets/images/fire-extinguishers-t.webp",
+    "m": "assets/images/fire-extinguishers-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "*/fire-and-safety"
+   ]
+  },
+  {
+   "key": "fire-ext-door",
+   "alt": "Fire extinguisher mounted beside a doorway",
+   "categories": [
+    "fire",
+    "door"
+   ],
+   "source": "Pexels",
+   "source_url": "https://images.pexels.com/photos/18071862/pexels-photo-18071862.jpeg",
+   "license": "Pexels License",
+   "files": {
+    "d": "assets/images/fire-ext-door-d.webp",
+    "t": "assets/images/fire-ext-door-t.webp",
+    "m": "assets/images/fire-ext-door-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "*/door-system",
+    "*/fire-and-safety"
+   ]
+  },
+  {
+   "key": "ac-split-wall",
+   "alt": "Wall-mounted split air conditioner in a modern room",
+   "categories": [
+    "hvac"
+   ],
+   "source": "Pexels",
+   "source_url": "https://images.pexels.com/photos/38788452/pexels-photo-38788452.jpeg",
+   "license": "Pexels License",
+   "files": {
+    "d": "assets/images/ac-split-wall-d.webp",
+    "t": "assets/images/ac-split-wall-t.webp",
+    "m": "assets/images/ac-split-wall-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1333
+   ],
+   "used_for": [
+    "*/havc-works"
+   ]
+  },
+  {
+   "key": "ac-outdoor-unit",
+   "alt": "Outdoor AC condenser unit mounted on a wall",
+   "categories": [
+    "hvac"
+   ],
+   "source": "Pexels",
+   "source_url": "https://images.pexels.com/photos/16848596/pexels-photo-16848596.jpeg",
+   "license": "Pexels License",
+   "files": {
+    "d": "assets/images/ac-outdoor-unit-d.webp",
+    "t": "assets/images/ac-outdoor-unit-t.webp",
+    "m": "assets/images/ac-outdoor-unit-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1502
+   ],
+   "used_for": [
+    "*/havc-works"
+   ]
+  },
+  {
+   "key": "floor-marble-doors",
+   "alt": "Marble-tiled hallway with panelled timber doors",
+   "categories": [
+    "flooring",
+    "door"
+   ],
+   "source": "Pexels",
+   "source_url": "https://images.pexels.com/photos/8092195/pexels-photo-8092195.jpeg",
+   "license": "Pexels License",
+   "files": {
+    "d": "assets/images/floor-marble-doors-d.webp",
+    "t": "assets/images/floor-marble-doors-t.webp",
+    "m": "assets/images/floor-marble-doors-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1335
+   ],
+   "used_for": [
+    "*/door-system",
+    "*/flooring-designs"
+   ]
+  },
+  {
+   "key": "pendant-black",
+   "alt": "Black pendant lamps hanging in a white room",
+   "categories": [
+    "lights"
+   ],
+   "source": "Pexels",
+   "source_url": "https://images.pexels.com/photos/408847/pexels-photo-408847.jpeg",
+   "license": "Pexels License",
+   "files": {
+    "d": "assets/images/pendant-black-d.webp",
+    "t": "assets/images/pendant-black-t.webp",
+    "m": "assets/images/pendant-black-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    1123
+   ],
+   "used_for": [
+    "*/lights-works"
+   ]
+  },
+  {
+   "key": "pendant-globe",
+   "alt": "Glass globe pendant lights from a ceiling",
+   "categories": [
+    "lights",
+    "ceiling"
+   ],
+   "source": "Pexels",
+   "source_url": "https://images.pexels.com/photos/37013105/pexels-photo-37013105.jpeg",
+   "license": "Pexels License",
+   "files": {
+    "d": "assets/images/pendant-globe-d.webp",
+    "t": "assets/images/pendant-globe-t.webp",
+    "m": "assets/images/pendant-globe-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    2667
+   ],
+   "used_for": [
+    "*/false-ceiling",
+    "*/lights-works"
+   ]
+  },
+  {
+   "key": "pendant-modern",
+   "alt": "Modern hanging pendant lamps in a minimalist space",
+   "categories": [
+    "lights"
+   ],
+   "source": "Pexels",
+   "source_url": "https://images.pexels.com/photos/28912914/pexels-photo-28912914.jpeg",
+   "license": "Pexels License",
+   "files": {
+    "d": "assets/images/pendant-modern-d.webp",
+    "t": "assets/images/pendant-modern-t.webp",
+    "m": "assets/images/pendant-modern-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     1000
+    ],
+    "t": [
+     1024,
+     768
+    ],
+    "m": [
+     720,
+     900
+    ]
+   },
+   "original_size": [
+    2000,
+    3000
+   ],
+   "used_for": [
+    "*/lights-works"
+   ]
+  }
+ ]
+}

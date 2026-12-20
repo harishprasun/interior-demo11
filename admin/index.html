@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ytimg.com; media-src 'self' blob:; frame-src 'self'; connect-src 'self' https://api.github.com https://*.workers.dev; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Website Dashboard</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/admin.css">
+<script src="../assets/js/site-config.js"></script>
+<script src="../assets/js/xlsx-lite.js" defer></script>
+<script src="../assets/js/admin.js" defer></script>
+</head>
+<body>
+<div id="login" class="login">
+  <form class="login-card" id="login-form" autocomplete="on">
+    <svg viewBox="0 0 40 40" width="48" height="48" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="10" fill="#c8642a"/><path d="M20 7l13 13-13 13L7 20z" fill="none" stroke="#fff" stroke-width="1.6"/><path d="M20 13l7 7-7 7-7-7z" fill="#fff"/></svg>
+    <h1>Website dashboard</h1>
+    <p class="muted">Sign in to edit and publish your website.</p>
+    <label>Website ID<input id="lg-slug" name="username" autocomplete="username" required pattern="[a-z0-9][a-z0-9-]{1,48}" placeholder="e.g. aaranya-demo"></label>
+    <label>Password<input id="lg-pass" name="password" type="password" autocomplete="current-password" required minlength="6"></label>
+    <button class="b primary" type="submit">Sign in</button>
+    <p class="err" id="lg-err" role="alert"></p>
+  </form>
+</div>
+<div id="app" class="app" hidden>
+  <header class="bar">
+    <strong class="logo" id="site-name">Dashboard</strong>
+    <label class="sr" for="page-select">Page</label>
+    <select id="page-select" title="Choose a page to edit"></select>
+    <div class="devices" role="group" aria-label="Preview size">
+      <button type="button" data-w="390" title="Mobile">📱</button><button type="button" data-w="820" title="Tablet">▭</button><button type="button" data-w="0" class="on" title="Laptop">🖥</button>
+    </div>
+    <span class="grow"></span>
+    <span class="status" id="status">Draft saved</span>
+    <button class="b" type="button" id="btn-view">View live</button>
+    <button class="b primary" type="button" id="btn-publish">Publish</button>
+    <button class="b ghost" type="button" id="btn-logout">Sign out</button>
+  </header>
+  <nav class="tabs" role="tablist" aria-label="Dashboard sections">
+    <button role="tab" data-tab="edit" class="on">✎ Edit</button>
+    <button role="tab" data-tab="sections">☰ Sections</button>
+    <button role="tab" data-tab="business">☎ Business</button>
+    <button role="tab" data-tab="theme">◐ Theme</button>
+    <button role="tab" data-tab="media">▣ Media</button>
+    <button role="tab" data-tab="menu">⚑ Menu</button>
+    <button role="tab" data-tab="publish">⇪ Publish</button>
+  </nav>
+  <aside class="panel" id="panel"></aside>
+  <main class="stage"><div class="frame-wrap" id="frame-wrap"><iframe id="preview" title="Website preview"></iframe></div></main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
